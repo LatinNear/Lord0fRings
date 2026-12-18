@@ -6,7 +6,7 @@
   <title>WebAR - Modelo 3D</title>
   <!-- Librerías A-Frame y MindAR -->
   <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
+ <script src="https://cdn.jsdelivr.net/gh/c-frame/aframe-extras@7.2.0/dist/aframe-extras.min.js"></script>
   <style>
     body { margin: 0; overflow: hidden; }
   </style>
@@ -36,7 +36,8 @@
         src="#modelo3d"
         position="0 0 0"
         rotation="0 0 0"
-        scale="1.5 1.5 1.5">
+        scale="1.5 1.5 1.5"
+        animation-mixer>
       </a-gltf-model>
     </a-entity>
 
